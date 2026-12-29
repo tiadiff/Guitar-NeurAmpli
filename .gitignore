@@ -32,3 +32,6 @@ obj/
 [Rr]elease*/
 Anonymously Collected Data/
 .vs/
+
+# NuGet packages, restored at build time
+packages/
